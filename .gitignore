@@ -1,0 +1,30 @@
+# --- Python & Jupyter ---
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# --- Operating System ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Text Editors / IDEs ---
+.vscode/
+.idea/
+
+# --- Virtual Environments ---
+venv/
+env/
+.env
+
+# --- LaTeX Build Artifacts ---
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# --- Local Snapshots ---
+tree.txt

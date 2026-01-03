@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+- family-names: "Jaiswal"
+  given-names: "Satyam"
+- family-names: "Mishra"
+  given-names: "Vishisht"
+title: "PRESTO: Predictive Residual Error Spatio-Temporal Orchestrator"
+
+preferred-citation:
+  type: software
+  authors:
+    - family-names: "Jaiswal"
+      given-names: "Satyam"
+    - family-names: "Mishra"
+      given-names: "Vishisht"
+  title: "PRESTO: Predictive Residual Error Spatio-Temporal Orchestrator"
+  year: 2026
+  version: 1.0.0
+  url: "https://github.com/Vishisht16/PRESTO"
+
+version: 1.0.0
+date-released: 2026-01-03
+url: "https://github.com/Vishisht16/PRESTO"
+license: CC-BY-NC-4.0
+abstract: >-
+  A deep transfer learning framework for forecasting satellite ephemeris 
+  and clock errors in data-scarce environments. Uses Graph Neural Networks, 
+  Semiparametric Decomposition, and Autoformers trained via a novel 
+  synthetic data augmentation strategy.
+keywords:
+  - satellite-navigation
+  - deep-learning
+  - time-series-forecasting
+  - graph-neural-networks
+  - navic
+  - ephemeris-error-forecasting
+  - clock-error-forecasting
+  - satellite-error-forecasting
